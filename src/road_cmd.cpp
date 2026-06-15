@@ -68,7 +68,7 @@ void ResetRoadTypes()
 	std::fill(insert, std::end(_roadtypes), RoadTypeInfo{});
 
 	_roadtypes_hidden_mask = {};
-	_roadtypes_road = {ROADTYPE_ROAD};
+	_roadtypes_road = { ROADTYPE_ROAD, ROADTYPE_DIRT };
 	_roadtypes_tram = {ROADTYPE_TRAM};
 }
 

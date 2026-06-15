@@ -16,6 +16,7 @@ typedef uint32_t RoadTypeLabel;
 
 static const RoadTypeLabel ROADTYPE_LABEL_ROAD = 'ROAD';
 static const RoadTypeLabel ROADTYPE_LABEL_TRAM = 'ELRL';
+static const RoadTypeLabel ROADTYPE_LABEL_DIRT = 'DIRT';
 
 /**
  * The different roadtypes we support
@@ -24,6 +25,7 @@ enum RoadType : uint8_t {
 	ROADTYPE_BEGIN   = 0,    ///< Used for iterations
 	ROADTYPE_ROAD    = 0,    ///< Basic road type
 	ROADTYPE_TRAM    = 1,    ///< Trams
+	ROADTYPE_DIRT    = 2,    ///< Dirt road
 	ROADTYPE_END     = 63,   ///< Used for iterations
 	INVALID_ROADTYPE = 63,   ///< flag for invalid roadtype
 };
